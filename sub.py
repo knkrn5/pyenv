@@ -10,7 +10,6 @@ if len(sys.argv) != 2:
     sys.exit("Usage: python subs.py <video or audio file>")
 
 src = sys.argv[1]
-# src = "/home/karan/Videos/Marvels The Punisher 2017 Season 1 Complete 720p WEBRip x264 [i_c]/audio/Marvel's The Punisher S01E10 Virtue of the Vicious.wav"
 out = os.path.splitext(src)[0] + ".srt"
 
 if os.path.exists(out):
